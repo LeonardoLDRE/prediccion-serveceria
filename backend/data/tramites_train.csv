@@ -1,0 +1,11 @@
+nombre,descripcion,tipo,duracion_dias,complejidad,prioridad
+Licencia de Funcionamiento,Permiso para operar un negocio,Licencia,5,8,Alta
+Pago de Impuestos,Trámite para pagar tributos municipales,Tributo,2,5,Media
+Autorización de Construcción,Permiso para iniciar obra,Licencia,10,9,Alta
+Certificado de Defensa Civil,Evaluación de seguridad del local,Inspección,7,8,Alta
+Solicitud de Árbitros,Trámite para resolución de conflictos,Legal,4,6,Media
+Limpieza Pública,Reclamo por basura o limpieza pública,Reclamo,1,3,Baja
+Cambio de Razón Social,Actualización de datos legales,Administrativo,3,6,Media
+Permiso de Anuncio Publicitario,Autorización para colocar anuncios,Licencia,4,7,Alta
+Reporte de Luminarias,Reclamo de alumbrado público,Reclamo,1,2,Baja
+Constancia de Posesión,Documento de propiedad,Administrativo,6,7,Alta

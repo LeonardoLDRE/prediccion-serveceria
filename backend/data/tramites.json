@@ -1,0 +1,10 @@
+[
+    {
+        "tipo_tramite": "Licencia",
+        "tiempo_estimado": 6,
+        "complejidad": 3,
+        "documentos_requeridos": 2,
+        "id": 1,
+        "prioridad": "Media"
+    }
+]
